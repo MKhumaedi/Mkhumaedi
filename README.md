@@ -1,10 +1,6 @@
 <h1 align="center">Hi 👋, I'm M Khumaedi</h1>
 👨‍💻 About Me
-
-- 🔭 I’m currently working on **React Projects**
-- 🌱 I’m learning **Next.js & TypeScript**
 - 💬 Ask me about **JavaScript, React, and Web Development**
-- ⚡ Fun fact: I love building modern UI
 
 ---
 
