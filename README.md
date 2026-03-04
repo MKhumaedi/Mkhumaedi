@@ -1,8 +1,4 @@
 <h1 align="center">Hi 👋, I'm M Khumaedi</h1>
-👨‍💻 About Me
-- 💬 Ask me about **JavaScript, React, and Web Development**
-
----
 
 ### 🌐 Connect with me
 
