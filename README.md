@@ -52,14 +52,4 @@
 
 ---
 
-### 🏆 GitHub Trophies
-
-<p align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=MKhumaedi&theme=radical&row=1&column=6"/>
-
-</p>
-
----
-
 ⭐ Profile [MKhumaedi](https://profile-edi.vercel.app/)
