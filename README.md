@@ -1,13 +1,5 @@
 <h1 align="center">Hi 👋, I'm M Khumaedi</h1>
 
-### 🌐 Connect with me
-
-<p align="left">
-<a href="https://github.com/MKhumaedi" target="blank">
-<img src="https://img.shields.io/github/followers/MKhumaedi?label=Follow&style=social"/>
-</a>
-</p>
-
 ---
 
 ### 🚀 Tech Stack
